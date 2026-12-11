@@ -1,0 +1,32 @@
+# ===== 敏感文件：绝不提交 =====
+.env
+.env.*
+opencode.json
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+logs/
+*.log
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+.claude/
+*.swp
+*~
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
